@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(GIT_AUTHOR_DATE=\"2026-02-03 21:15:00\" GIT_COMMITTER_DATE=\"2026-02-03 21:15:00\" git commit:*)"
+    ]
+  }
+}
